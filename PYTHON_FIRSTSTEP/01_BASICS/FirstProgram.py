@@ -38,4 +38,4 @@ print(not (a > b))
 val1 = False
 val2 = False
 print("and operaor:", val1 and val2)
-print("or operaor:", val1 or val2)
+print("or operaor:", a == b or a > b)
